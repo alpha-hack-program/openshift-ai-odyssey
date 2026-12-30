@@ -1,5 +1,8 @@
 # Red Hat OpenShift AI Odyssey
 
+> [!WARNING]
+> **This repository is deprecated.** Development continues in [alvarolop/openshift-ai-odyssey](https://github.com/alvarolop/openshift-ai-odyssey). The content below is kept for reference and is no longer updated.
+
 Your space suit for Red Hat OpenShift AI. Embark on a hands-on journey from zero to MLOps hero through practical missions and challenges! 🚀🪐
 
 ![OpenShift AI Odyssey learning path](docs/images/rhoai-learning-path.png)
